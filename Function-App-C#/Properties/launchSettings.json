@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Function_App_C_": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7046",
+      "launchBrowser": false
+    }
+  }
+}
